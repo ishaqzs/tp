@@ -436,62 +436,6 @@ The Korut Village of Wakhan </figcaption>
                   >
                 </p>
               </div>
-              <div class="agent-investigation" id="ask-your-agent">
-                <p class="comparison-label">Ask your agent the same question</p>
-                <div class="agent-terminal home-analysis-terminal">
-                  <div class="terminal-header">
-                    <span class="terminal-title"
-                      ><span class="terminal-dots" aria-hidden="true"
-                        ><i></i><i></i><i></i></span
-                      >Example prompt · Calculator</span
-                    >
-                    <button
-                      class="copy-button"
-                      type="button"
-                      data-copy="home-analysis-prompt"
-                      aria-label="Copy Calculator percentage question"
-                    >
-                      Copy
-                    </button>
-                  </div>
-                  <p class="terminal-prompt">
-                    <span class="prompt-symbol" aria-hidden="true">›</span
-                    ><span id="home-analysis-prompt"
-                      >Use REA to inspect Windows Calculator. Why does
-                      <span translate="no">200 + 10%</span> give 220?</span
-                    ><span class="terminal-cursor" aria-hidden="true"></span>
-                  </p>
-                  <div class="agent-reply">
-                    <p class="reply-label">
-                      Example answer · based on the findings
-                    </p>
-                    <p>
-                      After +, the % button takes
-                      <strong>a percentage of the first number.</strong>
-                    </p>
-                    <div class="agent-percent-rule">
-                      <code>10% of 200 = 20</code
-                      ><span aria-hidden="true">↓</span
-                      ><strong>200 + 20 = 220</strong>
-                    </div>
-                  </div>
-                </div>
-                <dl class="agent-evidence-roles">
-                  <div>
-                    <dt>REA supplies</dt>
-                    <dd>
-                      The handler’s instructions, decompiled code and calls.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Your agent explains</dt>
-                    <dd>
-                      Which branch applies, what it calculates and how to
-                      rebuild it.
-                    </dd>
-                  </div>
-                </dl>
-              </div>
               <figcaption>
                 Selected assembly from the installed Calculator DLL. The
                 thoughts and reply illustrate the findings.
