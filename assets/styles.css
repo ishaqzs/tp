@@ -3012,15 +3012,6 @@ pre code {
     }
 }
 
-html:lang(zh),html:lang(ja),html:lang(ps),html:lang(th),html[dir="rtl"] {
-    letter-spacing: normal
-}
-
-html:lang(zh) h1,html:lang(zh) h2,html:lang(zh) h3,html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3,html:lang(th) h1,html:lang(th) h2,html:lang(th) h3,html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3 {
-    letter-spacing: normal;
-    line-height: 1.35
-}
-
 html[dir="rtl"] code,html[dir="rtl"] pre,html[dir="rtl"] kbd,html[dir="rtl"] .dino-stage,html[dir="rtl"] .aegis-calculation {
     direction: ltr;
     unicode-bidi: isolate;
