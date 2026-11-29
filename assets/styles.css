@@ -367,7 +367,7 @@ section[id] {
     display: block
 }
 
-.nav-github,.nav-discord,.nav-x {
+.nav-github,.nav-instagram,.nav-x {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -380,12 +380,12 @@ section[id] {
     text-decoration: none
 }
 
-.nav-github:hover,.nav-discord:hover,.nav-x:hover {
+.nav-github:hover,.nav-instagram:hover,.nav-x:hover {
     background: var(--soft);
     color: var(--ink)
 }
 
-.nav-github svg,.nav-discord svg,.nav-x svg {
+.nav-github svg,.nav-instagram svg,.nav-x svg {
     display: block;
     flex-shrink: 0
 }
