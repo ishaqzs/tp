@@ -3119,3 +3119,7 @@ html[dir="rtl"] .breadcrumb,html[dir="rtl"] .brand-name {
   --font-sans: "Vazirmatn", var(--font-latin), sans-serif;
   --font-mono: var(--font-code), monospace;
 }
+:lang(fa) {
+  --font-sans: "Vazirmatn", var(--font-latin), sans-serif;
+  --font-mono: var(--font-code), monospace;
+}
