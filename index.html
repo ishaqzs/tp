@@ -82,8 +82,42 @@
     <script src="/assets/main.js" defer></script>
     <script type="module" src="/assets/home.js"></script>
     <script type="module" src="/dino-demo.js"></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://rea.tools/", "name": "The Afghan Wakhan Public Affairs Committee", "inLanguage": "en", "primaryImageOfPage": "https://rea.tools/assets/social-card.png"}</script>
-  <link rel="alternate" type="text/markdown" href="https://rea.tools/index.md" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tawpac.com",
+      "url": "https://tawpac.com/",
+      "name": "TawPac",
+      "alternateName": "The Afghan Wakhan Public Affairs Committee",
+      "publisher": {
+        "@id": "https://tawpac.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://tawpac.com/#organization",
+      "name": "The Afghan Wakhan Public Affairs Committee",
+      "alternateName": "TawPac",
+      "url": "https://tawpac.com/",
+      "founder": {
+        "@type": "Person",
+        "name": "Isak Khan",
+        "url": "https://isakkhan.com",
+        "sameAs": [
+          "https://zarghuna.com",
+          "https://visitwakhan.com",
+          "https://loykandahar.com"
+        ]
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="alternate" type="text/markdown" href="https://rea.tools/index.md" />
 <link rel="ard" type="application/json" href="https://rea.tools/.well-known/ard.json" />
 <link rel="ai-catalog" type="application/ai-catalog+json" href="https://rea.tools/.well-known/ai-catalog.json" />
 <link rel="related" type="application/json" title="Agent skills index" href="https://rea.tools/.well-known/agent-skills/index.json" />
